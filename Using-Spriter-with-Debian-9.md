@@ -14,4 +14,4 @@ wget http://fr.archive.ubuntu.com/ubuntu/pool/universe/g/gstreamer0.10/libgstrea
 sudo dpkg -i libgstreamer*.deb
 ```
 
-If this didn't work for you, or you add to take an extra step let me know and I will complete this page!
+If this didn't work for you, or you had to take an extra step let me know and I will complete this page!
